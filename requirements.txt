@@ -1,1 +1,1 @@
-airogram>=3.0
+aiogram>=3.0
